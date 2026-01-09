@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="voting">
+        <h1 style="text-align: center;">VOTE</h1>
+        <label for="userInput">Voter's Name:</label>
+        <input id="userInput" type="text" placeholder="Input your name!" name="voterName">
+        <label for="party">Choose your party:</label>
+        <select id="party" name="parties">
+            <option value="bjp">BJP</option>
+            <option value="cng">Congress</option>
+            <option value="aap">AAP</option>
+        </select>
+        <button id="vote" type="submit">Vote</button>
+        <br>
+    </form>
+    <h2 id="bjp">BJP</h2>
+    <ul id="bjpul"></ul>
+    <h2 id="cng">Congress</h2>
+    <ul id="cngul"></ul>
+    <h2 id="aap">AAP</h2>
+    <ul id="aapul"></ul>
+
+<script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+<script src="index.js"></script>
+</body>
+</html>
